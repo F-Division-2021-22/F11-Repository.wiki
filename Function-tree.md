@@ -8,6 +8,8 @@
 # Clustered Function Tree:
 
 
+![image](https://user-images.githubusercontent.com/97152073/152123706-829ca98c-23e4-4eb5-8a6a-d591c58f25fa.png)
+
 
 
 
