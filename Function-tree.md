@@ -8,7 +8,7 @@
 # Clustered Function Tree
 
 
-FUNCTION SUB DIVISIONS:
+## FUNCTION SUB DIVISIONS:
 
 1.Storage unit
 
