@@ -7,6 +7,6 @@
 |Maintainance|5|+||||||
 |User input|3|+|||||
 |Space|6|++|||||
-|+Score|41||||||
+|+Score||41|||||
 |-Score|||||||
 |Total|
