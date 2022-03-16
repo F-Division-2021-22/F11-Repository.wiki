@@ -5,4 +5,5 @@
 |2|Input for dispensing|![image](https://user-images.githubusercontent.com/97152073/158500447-8a0ab8a4-f13a-4b21-ba63-b33cb531f379.png)|![image](https://user-images.githubusercontent.com/97152073/158500828-0df09051-333a-4d3a-a417-348b99e3c3ed.png)|![image](https://user-images.githubusercontent.com/97152073/158500977-8b8e9382-c2cc-4405-8cb0-beb470f19998.png)
  | | 
 |3|Mechanism | ![image](https://user-images.githubusercontent.com/97152073/152104628-5afc596d-bb8d-4ca4-8403-0190a6aac99a.png)|![image](https://user-images.githubusercontent.com/97152073/152104819-5031d64e-b186-46c8-900e-377cf75f5a02.png) |![image](https://user-images.githubusercontent.com/97152073/154114612-a675316a-6180-4744-9cc4-d7bd4d1bd351.png) | |
-|4|Indication machine ON / OFF |![image](https://user-images.githubusercontent.com/97152073/158501434-fbfa9534-6494-4297-a17c-a19359646298.png) | | | |
+|4|Indication machine ON / OFF |![image](https://user-images.githubusercontent.com/97152073/158501434-fbfa9534-6494-4297-a17c-a19359646298.png) |![image](https://user-images.githubusercontent.com/97152073/158502054-f54822c6-a281-40b2-89cf-e94b873acdcf.png)
+ | | |
