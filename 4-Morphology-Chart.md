@@ -7,5 +7,4 @@
 |3|Mechanism | ![image](https://user-images.githubusercontent.com/97152073/152104628-5afc596d-bb8d-4ca4-8403-0190a6aac99a.png)|![image](https://user-images.githubusercontent.com/97152073/152104819-5031d64e-b186-46c8-900e-377cf75f5a02.png) |![image](https://user-images.githubusercontent.com/97152073/154114612-a675316a-6180-4744-9cc4-d7bd4d1bd351.png) | |
 |4|Indication machine ON / OFF |![image](https://user-images.githubusercontent.com/97152073/158501434-fbfa9534-6494-4297-a17c-a19359646298.png) |![image](https://user-images.githubusercontent.com/97152073/158502054-f54822c6-a281-40b2-89cf-e94b873acdcf.png)
  | | |
-|Motors that can be used|![image](https://user-images.githubusercontent.com/97152073/158502330-a612c762-e02f-47b7-a77d-f3a5099b3dfb.png)|![image](https://user-images.githubusercontent.com/97152073/158502488-61f89c72-4fcf-4481-ae22-2c49d353242d.png)
-|||
+|5|Motors that can be used|![image](https://user-images.githubusercontent.com/97152073/158502330-a612c762-e02f-47b7-a77d-f3a5099b3dfb.png)|![image](https://user-images.githubusercontent.com/97152073/158502488-61f89c72-4fcf-4481-ae22-2c49d353242d.png)|![image](https://user-images.githubusercontent.com/97152073/158502630-99c61d3d-19d9-4983-942a-9d45a0cbae81.png)||
