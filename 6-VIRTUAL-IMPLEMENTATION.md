@@ -8,12 +8,10 @@
 
 ![Screenshot (4)](https://user-images.githubusercontent.com/97152073/158535569-993b920a-622e-41a6-b914-e0b66ed98743.png)
 
-Motor
+## Motor
 
+![Screenshot (7)](https://user-images.githubusercontent.com/97152073/158536498-5fcd403f-4e2d-4fa8-88de-3a80e6f44c41.png)
 
-
-
-
-Motor Stand
+## Motor Stand
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/97152073/158535841-86dd4b3c-022f-4662-b492-b814d82099fc.png)
