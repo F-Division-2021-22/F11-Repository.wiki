@@ -19,3 +19,10 @@
 Rack Base
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/97152073/158536799-8756ac4d-2e81-4ef5-b85c-81b63ce2312b.png)
+
+Assembly
+
+![Screenshot (9)](https://user-images.githubusercontent.com/97152073/160811288-142d5913-de2e-4f2d-b939-ef1740003e80.png)
+
+
+
