@@ -21,7 +21,7 @@ We selected this model because
 |2|installation|+|it is easy to install|
 |3|Maintainance|++|easy to maintain|
 |4| Ease of use|++|it takes lesser time and effort to use|
-|5|Portability|--|The system is fixed and is not portable|
+|5|Portability|++|The system is not fixed and is portable|
 |6|space|+|it takes  2ft.*1ft|
 
 
