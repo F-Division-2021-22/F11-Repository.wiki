@@ -18,12 +18,10 @@ We selected this model because
 |Sl.no.|Objective|score|justification|
 |------|------|------|------|
 |1|Cost|+|It is expected to cost as the planned cost|
-
+|2|installation|+|it is easy to install|
+|3|Maintainance|++|easy to maintain|
 |4| Ease of use|++|it takes lesser time and effort to use|
-|2|Portability|--|The system is fixed and is not portable|
-|3|installation|+|it is easy to install|
-
-|5|Safety|-|it does not contain a lock system|
-|6|ease of use|--|it takes longer time to dispense|
+|5|Portability|--|The system is fixed and is not portable|
+|6|space|+|it takes  2ft.*1ft|
 
 
